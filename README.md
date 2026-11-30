@@ -33,7 +33,8 @@ O assistente consome dados dinâmicos diretamente de três APIs da NASA:
 ---
 
 ## 🚀 Como Executar o Projeto
-
+Colab: https://colab.research.google.com/drive/1xZxyGv0r9LQ1rRME8yacWJ4nI1npRtGN#scrollTo=a6AkE6iW0c3o (https://tinyurl.com/36w8ht4e)
+Slides: https://tinyurl.com/tp5ek9u5
 Você pode executar este projeto diretamente no **Google Colab**:
 
 1. Abra o arquivo do notebook no ambiente do Colab.
